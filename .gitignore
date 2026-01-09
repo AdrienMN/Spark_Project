@@ -1,0 +1,41 @@
+﻿# Spark/Hadoop generated data
+bal.db/
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Test data
+test-data/
+
+# Maven
+bal-project/target/
+bal-project/.classpath
+bal-project/.project
+bal-project/.settings/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Data files
+*.csv
+*.parquet
+*.log
+*.gz
+
+# Temporary files
+/tmp/
+/temp/
+/dumpA/
+/dumpB/
